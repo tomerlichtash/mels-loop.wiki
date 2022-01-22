@@ -1,1 +1,1 @@
-[Knowledge Base](KB)
+[Knowledge Base](Knowledge Base)
