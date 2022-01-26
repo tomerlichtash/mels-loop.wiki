@@ -1,2 +1,3 @@
-### jest runtime error involving temp directory on ramdrive
-https://github.com/facebook/jest/issues/7978
+- [Jest runtime error involving temp directory on ramdrive](https://github.com/facebook/jest/issues/7978)
+- [Jest docs] https://jestjs.io/docs/
+- [React Testing Library](https://testing-library.com/docs/react-testing-library/intro/)
