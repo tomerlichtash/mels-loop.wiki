@@ -1,6 +1,4 @@
-# ML Markdown Markup
-
-In ML project we provide a way to add captions to images (which are used as figures) and quotes, in the following way:
+In ML project we provide a way to add markup to the markdown files (yes), so we can attach captions to images (which are used as figures) and quotes, in the following way:
 
 ## Figure
 
