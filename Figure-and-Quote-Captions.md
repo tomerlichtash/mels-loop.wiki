@@ -18,6 +18,17 @@ Figure With a custom caption
 </figure>
 ```
 
+## Figure Template in FrontMatter
+
+```
+---
+figures: 
+   base: 2
+   auto: false
+   template: "Figure %d of %f"
+---
+```
+
 ## Blockquote
 Quotes content are specified within a `cite` tag, like so:
 
