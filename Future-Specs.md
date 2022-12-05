@@ -1,0 +1,5 @@
+- Blog specs
+- Footer Specs
+- Terms bibliography
+- Theme
+- Mobile text in viewport (codex, articles, dynamic, static)
