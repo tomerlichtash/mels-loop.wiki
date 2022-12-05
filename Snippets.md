@@ -16,7 +16,7 @@ function tryRealpath(path) {
 }
 ```
 
-`## touch-css.sh`
+## `touch-css.sh`
 ```
 #!/usr/bin/bash
 CSS_SRC=src/components/layout/layout.st.css
