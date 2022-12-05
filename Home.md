@@ -1,1 +1,1 @@
-[Knowledge Base](Knowledge-Base)
+[Custom Figures and BlockQuotes in ML's Markdown](https://github.com/tomerlichtash/mels-loop/wiki/Figure-and-Quote-Captions)
