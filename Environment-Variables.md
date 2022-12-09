@@ -15,7 +15,7 @@ Used for `Contact` form validation with reCAPTCHA. If you're setting up a dev en
 NEXT_PUBLIC_RECAPTCHA_KEY='6LeIxAcTAAAAAJcZVRqyHh71UMIEGNQ_MXjiZKhI'
 ```
 
-for _actual_ keys, please contact project maintainers.
+Should be added in [`.env.development`](https://github.com/tomerlichtash/mels-loop/blob/master/.env.development). For _actual_ keys, please contact project maintainers.
 
 ## `SENDGRID_API_KEY`
 Used for `Contact` form send via [SendGrid](https://sendgrid.com/) service.
