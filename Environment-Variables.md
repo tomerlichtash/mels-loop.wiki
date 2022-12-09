@@ -10,10 +10,11 @@ Used for blocking any public analytics from dev envs. Should be added in `.env.d
 
 ## `NEXT_PUBLIC_RECAPTCHA_KEY` (also: reCAPTCHA's `siteKey`)
 Used for `Contact` form validation with reCAPTCHA. If you're setting up a dev env, either locally or in CI, you'll need a `siteKey` for running a local `Contact` page. Use these keys to bypass/mock `siteKey`:
+
 ```
-* Site key: 6LeIxAcTAAAAAJcZVRqyHh71UMIEGNQ_MXjiZKhI
-* Secret key: 6LeIxAcTAAAAAGG-vFI1TnRWxMZNFuojJ4WifJWe
+NEXT_PUBLIC_RECAPTCHA_KEY='6LeIxAcTAAAAAJcZVRqyHh71UMIEGNQ_MXjiZKhI'
 ```
+
 (Source: [*reCAPTCHA* - Frequently Asked Questions](https://developers.google.com/recaptcha/docs/faq#id-like-to-run-automated-tests-with-recaptcha.-what-should-i-do))
 
 for _actual_ keys, please contact admins.
