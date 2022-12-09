@@ -9,7 +9,7 @@ Environment variables should be placed in either of these `.env` files:
 Used for blocking any public analytics from dev envs. Should be added in `.env.development` and set to `true`.
 
 ## `NEXT_PUBLIC_RECAPTCHA_KEY` (also: reCAPTCHA's `siteKey`)
-Used for `Contact` form validation with reCAPTCHA. If you're setting up a dev env, either locally or in CI, you'll need a `siteKey` for running a local `Contact` page. Use these keys to bypass/mock `siteKey`:
+Used for `Contact` form validation with reCAPTCHA. If you're setting up a dev env, either locally or in CI, you'll need a `siteKey` for running a local `Contact` page. Use these keys to bypass/mock `siteKey` (this mock key should be added to `.env.development` only):
 
 ```
 NEXT_PUBLIC_RECAPTCHA_KEY='6LeIxAcTAAAAAJcZVRqyHh71UMIEGNQ_MXjiZKhI'
