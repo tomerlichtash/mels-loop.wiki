@@ -13,3 +13,9 @@ Used for `Contact` form validation with reCAPTCHA. If you're setting up a dev en
 (Source: [*reCAPTCHA* - Frequently Asked Questions](https://developers.google.com/recaptcha/docs/faq#id-like-to-run-automated-tests-with-recaptcha.-what-should-i-do))
 
 for _actual_ keys, please contact admins.
+
+## `SENDGRID_API_KEY`
+Used for `Contact` form send via [SendGrid](https://sendgrid.com/) service.
+
+## `CLOUDINARY_CLOUD_NAME`
+Used for all-around images fetching from [Cloudinary](https://cloudinary.com/).
